@@ -1,0 +1,65 @@
+{
+  "policy_name": "SpendGuard Corporate Expense Policy",
+  "company": "Steppe Trade LLP (fictional demo company)",
+  "version": "1.0",
+  "effective_date": "2026-01-01",
+  "base_currency": "KZT",
+  "disclaimer": "Internal policy of a fictional demo company. These limits are not legal norms of the Republic of Kazakhstan.",
+
+  "categories": {
+    "Taxi":              { "limit": 10000,  "receipt_required": true,  "allowed": true  },
+    "Meals":             { "limit": 15000,  "receipt_required": true,  "allowed": true  },
+    "Hotel":             { "limit": 50000,  "receipt_required": true,  "allowed": true  },
+    "Flight":            { "limit": 150000, "receipt_required": true,  "allowed": true  },
+    "Office Supplies":   { "limit": 30000,  "receipt_required": true,  "allowed": true  },
+    "Entertainment":     { "limit": 40000,  "receipt_required": true,  "allowed": true  },
+    "Alcohol":           { "limit": 0,      "receipt_required": false, "allowed": false },
+    "Personal Expenses": { "limit": 0,      "receipt_required": false, "allowed": false }
+  },
+
+  "general_rules": {
+    "daily_meals_limit": 25000,
+    "monthly_taxi_limit_per_employee": 100000,
+    "high_risk_overspending_pct": 0.20,
+    "large_expense_approval_threshold": 100000
+  },
+
+  "rules": {
+    "R01": { "name": "Category limit exceeded",                 "name_ru": "Превышение лимита категории",              "risk": "Medium",   "action": "Review",    "enabled": true },
+    "R02": { "name": "Limit exceeded by more than threshold",   "name_ru": "Превышение лимита более чем на 20%",       "risk": "High",     "action": "Review",    "enabled": true },
+    "R03": { "name": "Required receipt missing",                "name_ru": "Отсутствует обязательный чек",             "risk": "High",     "action": "Review",    "enabled": true },
+    "R04": { "name": "Prohibited expense category",             "name_ru": "Запрещённая категория расходов",           "risk": "Critical", "action": "Violation", "enabled": true },
+    "R05": { "name": "Potential duplicate transaction",         "name_ru": "Потенциальный дубликат операции",          "risk": "High",     "action": "Violation", "enabled": true },
+    "R06": { "name": "Zero or negative amount",                 "name_ru": "Отрицательная или нулевая сумма",          "risk": "High",     "action": "Violation", "enabled": true },
+    "R07": { "name": "Daily meals limit exceeded",              "name_ru": "Превышен дневной лимит на питание",        "risk": "Medium",   "action": "Review",    "enabled": true },
+    "R08": { "name": "Monthly taxi limit exceeded",             "name_ru": "Превышен месячный лимит на такси",         "risk": "High",     "action": "Violation", "enabled": true },
+    "R09": { "name": "Required manager approval missing",       "name_ru": "Отсутствует обязательное согласование",    "risk": "High",     "action": "Review",    "enabled": true },
+    "R10": { "name": "Business purpose not specified",          "name_ru": "Не указана бизнес-цель расхода",           "risk": "Medium",   "action": "Review",    "enabled": true },
+    "R11": { "name": "Unknown expense category",                "name_ru": "Неизвестная категория расходов",           "risk": "Review",   "action": "Review",    "enabled": true },
+    "R12": { "name": "Invalid or incomplete data",              "name_ru": "Некорректные или неполные данные",         "risk": "High",     "action": "Review",    "enabled": true },
+    "R13": { "name": "Non-base currency (manual conversion)",   "name_ru": "Валюта не KZT — ручная проверка",          "risk": "Review",   "action": "Review",    "enabled": true }
+  },
+
+  "governance": {
+    "ai_enabled": true,
+    "roles": ["Analyst", "Finance Manager", "Internal Control"],
+    "authorized_ai_roles": ["Finance Manager", "Internal Control"],
+    "authorized_approver_roles": ["Finance Manager", "Internal Control"],
+    "policy_editor_roles": ["Internal Control"],
+    "excluded_fields": ["Transaction_ID", "Employee_ID", "Employee_Name", "Receipt_ID", "Business_Purpose"],
+    "min_group_size": 3,
+    "max_payload_chars": 15000,
+    "require_human_approval": true,
+    "ai_allowed_tasks": [
+      "Interpret KPIs that were already calculated by the Python engine",
+      "Write a draft analytical conclusion",
+      "Suggest financial control measures"
+    ],
+    "ai_prohibited_tasks": [
+      "Perform or change financial calculations",
+      "Make final approval or rejection decisions",
+      "Receive personal or transaction-level data",
+      "Accuse specific employees of misconduct"
+    ]
+  }
+}

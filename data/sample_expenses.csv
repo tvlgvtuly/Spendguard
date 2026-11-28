@@ -1,0 +1,151 @@
+﻿Transaction_ID,Employee_ID,Department,Date,Category,Amount,Currency,Receipt_Available,Receipt_ID,Business_Purpose,Manager_Approval
+TXN-0001,EMP21,Operations,2026-01-05,Meals,11000,KZT,Yes,R-1088,Business lunch with client,Yes
+TXN-0002,EMP33,IT,2026-01-08,Taxi,9500,KZT,Yes,R-1067,Bank visit,Yes
+TXN-0003,EMP32,IT,2026-01-08,Taxi,7000,KZT,Yes,R-1115,Visit to partner office,No
+TXN-0004,EMP30,IT,2026-01-09,Taxi,4500,KZT,Yes,R-1040,Airport transfer,Yes
+TXN-0005,EMP03,Sales,2026-01-14,Flight,115500,KZT,Yes,R-1016,Business trip to Aktobe,Yes
+TXN-0006,EMP19,Operations,2026-01-14,Flight,89500,KZT,Yes,R-1030,Business trip to Astana,Yes
+TXN-0007,EMP29,Finance,2026-01-14,Hotel,39000,KZT,Yes,R-1082,Conference accommodation,Yes
+TXN-0008,EMP26,Administration,2026-01-16,Meals,6000,KZT,Yes,R-1095,Business lunch with client,No
+TXN-0009,EMP11,Marketing,2026-01-16,Taxi,8000,KZT,Yes,R-1104,Client meeting,No
+TXN-0010,EMP12,Marketing,2026-01-19,Meals,6000,KZT,Yes,R-1021,Team working lunch,Yes
+TXN-0011,EMP14,Marketing,2026-01-19,Taxi,8500,KZT,Yes,R-1033,Client meeting,Yes
+TXN-0012,EMP08,Sales,2026-01-20,Flight,73500,KZT,Yes,R-1096,Industry conference,No
+TXN-0013,EMP29,Finance,2026-01-20,Taxi,6500,KZT,Yes,R-1112,Bank visit,Yes
+TXN-0014,EMP17,Operations,2026-01-21,Flight,98500,KZT,Yes,R-1044,Industry conference,Yes
+TXN-0015,EMP16,Operations,2026-01-21,Taxi,8000,KZT,Yes,R-1078,Visit to partner office,Yes
+TXN-0016,EMP29,Finance,2026-01-22,Meals,5500,KZT,Yes,R-1014,Team working lunch,No
+TXN-0017,EMP25,Administration,2026-01-22,Taxi,5500,KZT,Yes,R-1020,Client meeting,No
+TXN-0018,EMP22,Operations,2026-01-22,Meals,4500,KZT,Yes,R-1023,Lunch during business trip,No
+TXN-0019,EMP33,IT,2026-01-22,Taxi,5000,KZT,Yes,R-1053,Client meeting,No
+TXN-0020,EMP31,IT,2026-01-22,Meals,9500,KZT,Yes,R-1090,Lunch during business trip,Yes
+TXN-0021,EMP23,Administration,2026-01-26,Taxi,8500,KZT,Yes,R-1092,Airport transfer,No
+TXN-0022,EMP14,Marketing,2026-01-26,Taxi,3000,KZT,Yes,R-1093,Client meeting,No
+TXN-0023,EMP32,IT,2026-01-26,Meals,10000,KZT,Yes,R-1101,Team working lunch,No
+TXN-0024,EMP21,Operations,2026-01-26,Personal Expenses,45000,KZT,Yes,R-1141,Phone purchase,No
+TXN-0025,EMP32,IT,2026-01-27,Entertainment,17500,KZT,Yes,R-1037,Corporate client event,Yes
+TXN-0026,EMP19,Operations,2026-01-27,Flight,100500,KZT,Yes,R-1114,Business trip to Astana,Yes
+TXN-0027,EMP15,Marketing,2026-01-28,Alcohol,32000,KZT,Yes,R-1140,Team celebration,No
+TXN-0028,EMP04,Sales,2026-02-02,Taxi,9000,KZT,Yes,R-1001,Daily client visits,No
+TXN-0029,EMP02,Sales,2026-02-02,Hotel,42000,KZT,Yes,R-1122,Conference accommodation,Yes
+TXN-0030,EMP02,Sales,2026-02-02,Hotel,42000,KZT,Yes,R-1122,Conference accommodation,Yes
+TXN-0031,EMP04,Sales,2026-02-03,Taxi,9000,KZT,Yes,R-1002,Daily client visits,Yes
+TXN-0032,EMP08,Sales,2026-02-03,Taxi,8500,KZT,Yes,R-1046,Client meeting,No
+TXN-0033,EMP22,Operations,2026-02-03,Taxi,5000,KZT,Yes,R-1113,Bank visit,No
+TXN-0034,EMP13,Marketing,2026-02-03,Entertainment,55000,KZT,Yes,R-1130,Partner reception,Yes
+TXN-0035,EMP04,Sales,2026-02-04,Taxi,9000,KZT,Yes,R-1003,Daily client visits,Yes
+TXN-0036,EMP08,Sales,2026-02-04,Taxi,3500,KZT,Yes,R-1015,Visit to partner office,No
+TXN-0037,EMP06,Sales,2026-02-04,Entertainment,21000,KZT,Yes,R-1079,Partner reception,No
+TXN-0038,EMP26,Administration,2026-02-04,Meals,11500,KZT,Yes,R-1107,Team working lunch,Yes
+TXN-0039,EMP24,Administration,2026-02-04,Office Supplies,33000,KZT,Yes,R-1128,Presentation materials,Yes
+TXN-0040,EMP04,Sales,2026-02-05,Taxi,9000,KZT,Yes,R-1004,Daily client visits,Yes
+TXN-0041,EMP29,Finance,2026-02-05,Office Supplies,16000,KZT,Yes,R-1026,Printer cartridges,Yes
+TXN-0042,EMP05,Sales,2026-02-05,Hotel,65000,KZT,Yes,R-1129,Conference accommodation,Yes
+TXN-0043,EMP04,Sales,2026-02-06,Taxi,9000,KZT,Yes,R-1005,Daily client visits,No
+TXN-0044,EMP07,Sales,2026-02-06,Office Supplies,6500,KZT,Yes,R-1019,Presentation materials,Yes
+TXN-0045,EMP29,Finance,2026-02-06,Hotel,34500,KZT,Yes,R-1028,Business trip to Shymkent,Yes
+TXN-0046,EMP05,Sales,2026-02-06,Taxi,2500,KZT,Yes,R-1051,Bank visit,Yes
+TXN-0047,EMP22,Operations,2026-02-06,Taxi,-4500,KZT,Yes,R-1143,Refund correction,Yes
+TXN-0048,EMP04,Sales,2026-02-09,Taxi,9000,KZT,Yes,R-1006,Daily client visits,No
+TXN-0049,EMP22,Operations,2026-02-09,Taxi,6500,KZT,Yes,R-1024,Bank visit,No
+TXN-0050,EMP06,Sales,2026-02-09,Hotel,29500,KZT,Yes,R-1056,Conference accommodation,Yes
+TXN-0051,EMP21,Operations,2026-02-09,Hotel,32500,KZT,Yes,R-1086,Conference accommodation,No
+TXN-0052,EMP04,Sales,2026-02-10,Taxi,9000,KZT,Yes,R-1007,Daily client visits,No
+TXN-0053,EMP04,Sales,2026-02-11,Taxi,9000,KZT,Yes,R-1008,Daily client visits,Yes
+TXN-0054,EMP25,Administration,2026-02-11,Meals,5000,KZT,Yes,R-1071,Team working lunch,Yes
+TXN-0055,EMP18,Operations,2026-02-11,Taxi,7500,KZT,Yes,R-1081,Visit to partner office,Yes
+TXN-0056,EMP14,Marketing,2026-02-11,Taxi,8500,KZT,Yes,R-1083,Airport transfer,Yes
+TXN-0057,EMP04,Sales,2026-02-12,Taxi,9000,KZT,Yes,R-1009,Daily client visits,Yes
+TXN-0058,EMP17,Operations,2026-02-12,Taxi,7000,KZT,Yes,R-1047,Airport transfer,Yes
+TXN-0059,EMP17,Operations,2026-02-12,Meals,5500,KZT,Yes,R-1062,Lunch during business trip,No
+TXN-0060,EMP29,Finance,2026-02-12,Office Supplies,21000,KZT,Yes,R-1100,Presentation materials,No
+TXN-0061,EMP33,IT,2026-02-12,Hotel,31000,KZT,Yes,R-1102,Business trip to Shymkent,Yes
+TXN-0062,EMP04,Sales,2026-02-13,Taxi,9000,KZT,Yes,R-1010,Daily client visits,Yes
+TXN-0063,EMP29,Finance,2026-02-13,Meals,7500,KZT,Yes,R-1045,Business lunch with client,No
+TXN-0064,EMP28,Finance,2026-02-13,Meals,8500,KZT,Yes,R-1105,Business lunch with client,Yes
+TXN-0065,EMP08,Sales,2026-02-13,Flight,450,USD,Yes,R-1136,Conference in Dubai,Yes
+TXN-0066,EMP04,Sales,2026-02-16,Taxi,9000,KZT,Yes,R-1011,Daily client visits,Yes
+TXN-0067,EMP17,Operations,2026-02-16,Taxi,6500,KZT,Yes,R-1050,Bank visit,Yes
+TXN-0068,EMP22,Operations,2026-02-16,Taxi,7500,KZT,Yes,R-1054,Airport transfer,Yes
+TXN-0069,EMP33,IT,2026-02-17,Taxi,6000,KZT,Yes,R-1109,Visit to partner office,Yes
+TXN-0070,EMP30,IT,2026-02-17,Office Supplies,0,KZT,Yes,R-1144,Stationery,No
+TXN-0071,EMP03,Sales,2026-02-18,Office Supplies,5500,KZT,Yes,R-1042,Presentation materials,Yes
+TXN-0072,EMP12,Marketing,2026-02-18,Hotel,31500,KZT,Yes,R-1091,Conference accommodation,No
+TXN-0073,EMP04,Sales,2026-02-18,Taxi,9000,KZT,Yes,R-1145,Daily client visits,Yes
+TXN-0074,EMP21,Operations,2026-02-19,Hotel,43500,KZT,Yes,R-1063,Conference accommodation,Yes
+TXN-0075,EMP10,Marketing,2026-02-19,Flight,132500,KZT,Yes,R-1098,Industry conference,Yes
+TXN-0076,EMP11,Marketing,2026-02-19,Meals,9500,KZT,Yes,R-1123,Lunch during business trip,Yes
+TXN-0077,EMP11,Marketing,2026-02-19,Meals,9500,KZT,Yes,R-1123,Lunch during business trip,Yes
+TXN-0078,EMP28,Finance,2026-02-20,Meals,10000,KZT,Yes,R-1108,Business lunch with client,No
+TXN-0079,,Unknown,2026-02-20,Taxi,5500,KZT,Yes,R-1135,Airport transfer,No
+TXN-0080,EMP09,Sales,2026-02-23,Office Supplies,27500,KZT,Yes,R-1065,Stationery for department,Yes
+TXN-0081,EMP06,Sales,2026-02-24,Taxi,7500,KZT,Yes,R-1060,Client meeting,No
+TXN-0082,EMP31,IT,2026-02-24,Meals,9000,KZT,Yes,R-1094,Lunch during business trip,Yes
+TXN-0083,EMP02,Sales,2026-02-24,Office Supplies,22500,KZT,Yes,R-1111,Printer cartridges,No
+TXN-0084,EMP26,Administration,2026-02-24,Personal Expenses,12000,KZT,Yes,R-1142,Gift,No
+TXN-0085,EMP28,Finance,2026-02-25,Meals,10500,KZT,Yes,R-1106,Business lunch with client,No
+TXN-0086,EMP18,Operations,2026-02-26,Flight,67000,KZT,Yes,R-1119,Industry conference,No
+TXN-0087,EMP17,Operations,2026-02-27,Meals,4500,KZT,Yes,R-1057,Lunch during business trip,Yes
+TXN-0088,EMP22,Operations,2026-02-27,Entertainment,26500,KZT,Yes,R-1099,Corporate client event,No
+TXN-0089,EMP17,Operations,2026-02-27,Taxi,2500,KZT,Yes,R-1117,Airport transfer,Yes
+TXN-0090,EMP31,IT,2026-02-27,Gym Membership,18000,KZT,Yes,R-1134,Fitness,No
+TXN-0091,EMP07,Sales,2026-03-02,Meals,11000,KZT,Yes,R-1017,Team working lunch,No
+TXN-0092,EMP16,Operations,2026-03-02,Taxi,8500,KZT,Yes,R-1041,Client meeting,Yes
+TXN-0093,EMP14,Marketing,2026-03-02,Meals,14000,KZT,Yes,R-1137,Team working lunch,No
+TXN-0094,EMP14,Marketing,2026-03-02,Meals,13000,KZT,Yes,R-1138,Business lunch with client,Yes
+TXN-0095,EMP02,Sales,2026-03-03,Meals,10000,KZT,Yes,R-1012,Team working lunch,No
+TXN-0096,EMP21,Operations,2026-03-03,Meals,9500,KZT,Yes,R-1039,Lunch during business trip,Yes
+TXN-0097,EMP18,Operations,2026-03-03,Meals,9500,KZT,Yes,R-1059,Team working lunch,Yes
+TXN-0098,EMP29,Finance,2026-03-03,Flight,124500,KZT,Yes,R-1089,Business trip to Aktobe,Yes
+TXN-0099,EMP14,Marketing,2026-03-04,Hotel,23500,KZT,Yes,R-1018,Business trip to Shymkent,Yes
+TXN-0100,EMP22,Operations,2026-03-04,Office Supplies,9500,KZT,Yes,R-1058,Printer cartridges,No
+TXN-0101,EMP25,Administration,2026-03-04,Meals,12000,KZT,Yes,R-1084,Lunch during business trip,No
+TXN-0102,EMP18,Operations,2026-03-05,Entertainment,12500,KZT,Yes,R-1029,Corporate client event,No
+TXN-0103,EMP15,Marketing,2026-03-05,Hotel,28500,KZT,Yes,R-1066,Business trip to Shymkent,No
+TXN-0104,EMP02,Sales,2026-03-05,Office Supplies,22000,KZT,Yes,R-1121,Stationery for department,No
+TXN-0105,EMP17,Operations,2026-03-06,Taxi,9000,KZT,Yes,R-1076,Client meeting,Yes
+TXN-0106,EMP12,Marketing,2026-03-09,Flight,117500,KZT,Yes,R-1069,Business trip to Aktobe,Yes
+TXN-0107,EMP20,Operations,2026-03-09,Hotel,38000,KZT,No,,Business trip to Astana,Yes
+TXN-0108,EMP33,IT,2026-03-10,Taxi,3500,KZT,Yes,R-1043,Bank visit,No
+TXN-0109,EMP20,Operations,2026-03-10,Meals,12000,KZT,Yes,R-1052,Lunch during business trip,No
+TXN-0110,EMP22,Operations,2026-03-10,Hotel,26000,KZT,Yes,R-1085,Conference accommodation,No
+TXN-0111,EMP16,Operations,2026-03-10,Flight,120000,KZT,Yes,R-1132,Industry conference,No
+TXN-0112,EMP11,Marketing,2026-03-11,Taxi,4500,KZT,Yes,R-1025,Visit to partner office,Yes
+TXN-0113,EMP18,Operations,2026-03-11,Office Supplies,21000,KZT,Yes,R-1124,Presentation materials,No
+TXN-0114,EMP18,Operations,2026-03-11,Office Supplies,21000,KZT,Yes,R-1124,Presentation materials,No
+TXN-0115,EMP29,Finance,2026-03-12,Entertainment,29500,KZT,Yes,R-1038,Client dinner,No
+TXN-0116,EMP16,Operations,2026-03-13,Hotel,47000,KZT,Yes,R-1022,Business trip to Astana,Yes
+TXN-0117,EMP06,Sales,2026-03-13,Entertainment,29500,KZT,Yes,R-1036,Corporate client event,Yes
+TXN-0118,EMP19,Operations,2026-03-13,Taxi,5000,KZT,Yes,R-1068,Visit to partner office,Yes
+TXN-0119,EMP17,Operations,2026-03-13,Hotel,33500,KZT,Yes,R-1073,Business trip to Shymkent,Yes
+TXN-0120,EMP12,Marketing,2026-03-16,Meals,17000,KZT,Yes,R-1127,Business lunch with client,No
+TXN-0121,EMP16,Operations,2026-03-17,Meals,6500,KZT,Yes,R-1013,Business lunch with client,No
+TXN-0122,EMP25,Administration,2026-03-17,Taxi,6500,KZT,Yes,R-1125,Visit to partner office,Yes
+TXN-0123,EMP19,Operations,2026-03-18,Meals,22000,KZT,Yes,R-1131,Team working lunch,Yes
+TXN-0124,EMP08,Sales,2026-03-19,Office Supplies,13000,KZT,Yes,R-1032,Presentation materials,No
+TXN-0125,EMP08,Sales,2026-03-19,Taxi,7000,KZT,Yes,R-1049,Client meeting,Yes
+TXN-0126,EMP09,Sales,2026-03-19,Alcohol,25000,KZT,Yes,R-1139,Client dinner,No
+TXN-0127,EMP05,Sales,2026-03-20,Entertainment,14500,KZT,Yes,R-1055,Corporate client event,Yes
+TXN-0128,EMP03,Sales,2026-03-20,Taxi,11000,KZT,Yes,R-1126,Client meeting,No
+TXN-0129,EMP33,IT,2026-03-23,Taxi,3000,KZT,Yes,R-1027,Airport transfer,Yes
+TXN-0130,EMP11,Marketing,2026-03-23,Office Supplies,11000,KZT,Yes,R-1074,Printer cartridges,Yes
+TXN-0131,EMP31,IT,2026-03-24,Taxi,8500,KZT,Yes,R-1031,Airport transfer,No
+TXN-0132,EMP23,Administration,2026-03-24,Entertainment,16000,KZT,Yes,R-1080,Client dinner,No
+TXN-0133,EMP01,Sales,2026-03-25,Taxi,8000,KZT,Yes,R-1070,Client meeting,Yes
+TXN-0134,EMP25,Administration,2026-03-25,Office Supplies,4500,KZT,Yes,R-1072,Presentation materials,Yes
+TXN-0135,EMP17,Operations,2026-03-25,Taxi,5000,KZT,Yes,R-1103,Airport transfer,Yes
+TXN-0136,EMP32,IT,2026-03-26,Taxi,9000,KZT,Yes,R-1077,Visit to partner office,Yes
+TXN-0137,EMP31,IT,2026-03-26,Taxi,4500,KZT,Yes,R-1097,Bank visit,No
+TXN-0138,EMP27,Finance,2026-03-26,Flight,106500,KZT,Yes,R-1110,Business trip to Astana,Yes
+TXN-0139,EMP22,Operations,2026-03-27,Meals,5000,KZT,Yes,R-1034,Team working lunch,Yes
+TXN-0140,EMP19,Operations,2026-03-27,Meals,11000,KZT,Yes,R-1048,Lunch during business trip,Yes
+TXN-0141,EMP15,Marketing,2026-03-27,Meals,5000,KZT,Yes,R-1061,Business lunch with client,Yes
+TXN-0142,EMP28,Finance,2026-03-27,Taxi,8500,KZT,Yes,R-1075,Bank visit,Yes
+TXN-0143,EMP17,Operations,2026-03-30,Taxi,7000,KZT,Yes,R-1035,Bank visit,Yes
+TXN-0144,EMP21,Operations,2026-03-30,Office Supplies,6500,KZT,Yes,R-1064,Stationery for department,No
+TXN-0145,EMP10,Marketing,2026-03-30,Taxi,8000,KZT,Yes,R-1087,Airport transfer,Yes
+TXN-0146,EMP32,IT,2026-03-30,Hotel,40500,KZT,Yes,R-1118,Conference accommodation,Yes
+TXN-0147,EMP16,Operations,2026-03-31,Hotel,47500,KZT,Yes,R-1116,Business trip to Astana,No
+TXN-0148,EMP09,Sales,2026-03-31,Flight,66500,KZT,Yes,R-1120,Industry conference,Yes
+TXN-0149,EMP06,Sales,2026-03-31,Taxi,7000,KZT,No,,Bank visit,Yes
+TXN-0150,EMP07,Sales,2026-03-31,Office Supplies,14000,KZT,Yes,R-1133,,No
